@@ -98,3 +98,26 @@ Finally, you can always drop a mail:
    quite easy to fix, but I don't feel like spending time on something that
    neither has a use for me or can be proved to be correct.  I don't have such
    big disks :P.
+
+<!-- portfolio-readme-start -->
+## Project Snapshot
+**Project:** ext4fuse
+**Category:** systems
+
+Filesystem utility build that compiles with Make and runs locally. Strengthened systems programming skills through practical filesystem internals experimentation.
+
+## Tech Stack
+- C
+- FUSE
+- Make
+- Linux Filesystems
+
+## Quick Start
+```bash
+make
+```
+
+## Maintainer
+- Utsav Anand
+- GitHub: https://github.com/utsavanand0209
+<!-- portfolio-readme-end -->
